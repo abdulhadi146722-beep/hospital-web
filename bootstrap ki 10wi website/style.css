@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.footer {
+  background: #111;
+  color: #fff;
+  padding: 40px 0;
+  font-family: Arial, sans-serif;
+  margin-top: 80px;
+}
+
+.footer-container {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer-section {
+  flex: 1;
+  min-width: 250px;
+  margin: 10px 20px;
+}
+
+.footer-section h2 {
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+.footer-section ul {
+  list-style: none;
+}
+
+.footer-section ul li {
+  margin: 8px 0;
+}
+
+.footer-section ul li a {
+  text-decoration: none;
+  color: #bbb;
+  transition: 0.3s;
+}
+
+.footer-section ul li a:hover {
+  color: #fff;
+}
+
+.social-icons a {
+  color: #bbb;
+  margin-right: 15px;
+  font-size: 22px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #fff;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding: 15px;
+  background: #0d0d0d;
+  margin-top: 20px;
+  font-size: 14px;
+}
+.hospital-card {
+    border-radius: 20px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .hospital-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 15px 25px rgba(0,0,0,0.15);
+  }
+
+  /* Image container */
+  .img-container {
+    overflow: hidden;
+  }
+
+  /* Hover zoom effect on image */
+  .img-container img {
+    height: 230px;
+    width: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+  }
+
+  .hospital-card:hover .img-container img {
+    transform: scale(1.15);
+  }
+  .ser{
+    text-align: center;
+    margin-top: 40px;
+  }
+  .review-card {
+    border-radius: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  .review-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 15px 25px rgba(0,0,0,0.15);
+  }
+  .h22{
+            text-align: center;
+            margin-top: 20px;
+
+        }
+        .h2d{
+             text-align: center;
+            margin-top: 20px;
+        }
+        .pd{
+ text-align: center;
+            margin-top: 20px;
+        }
+        .form{
+          width: 350px;
+          margin-left: 500px;
+          border: 2px solid gray;
+          padding: 15px;
+          border-radius: 20px;
+          background-color: rgb(230, 230, 230);
+        }
+        .head-1{
+          text-align: center;
+          margin-top: 60px;
+        }
+        .p-1{
+        text-align: center;
+        margin-top: 30px;
+
+        }
+  
